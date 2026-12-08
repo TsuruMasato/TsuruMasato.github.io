@@ -3,6 +3,15 @@ layout: home
 title: ""
 ---
 
+# CUE7-Slalom: Hybrid system of RL and MPC
+
+<video width="640" height="360" controls>
+  <source src="./video/humanoids2026_video_compressed.mp4" type="video/mp4">
+</video>
+
+![Humanoidsポスター_1204](https://github.com/user-attachments/assets/563145bf-98fa-493c-9f18-5bbb983259e1)
+
+
 # Torque-controlled Centroidal Dynamics QP-MPC
 
 <video width="640" height="360" controls>
