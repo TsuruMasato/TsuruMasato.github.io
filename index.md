@@ -3,7 +3,9 @@ layout: home
 title: ""
 ---
 
-# CUE7-Slalom: Hybrid system of RL and MPC
+# CUE7-Slalom: Autonomous Navigation for a Wheel-Legged Humanoid Using RL and MPC
+
+Each of CUE7's arms weighs about 9 kg and is driven by a separate task-specific controller. To support an extended demonstration, we developed a lower-body control system that uses reinforcement learning (RL) to maintain balance during upper-body motion and model predictive control (MPC) to follow the planned route accurately.
 
 <video width="640" height="360" controls>
   <source src="./video/humanoids2026_video_compressed.mp4" type="video/mp4">
@@ -14,6 +16,8 @@ title: ""
 
 # Torque-controlled Centroidal Dynamics QP-MPC
 
+We developed a centroidal MPC controller that models the humanoid as a single rigid body, uses ground reaction forces as control inputs, and relies on a state estimator for the center of mass. In simulation, the controller enabled dynamic motions such as single-leg hopping, with both feet briefly off the ground. On the physical robot, we used a simplified joint friction model to compute compensation torques and verified that the robot could balance on one leg.
+
 <video width="640" height="360" controls>
   <source src="../video/robomech2025_video_compressed.mp4" type="video/mp4">
 </video>
@@ -23,17 +27,9 @@ title: ""
 
 # 3D Vision Recognition and Online Motion Planning
 
-地震被災地、放射能汚染領域、途上国、月面など、地図なし・通信不安定な状況下でも自律活動を可能とするため、AI搭載型ロボットの研究・開発を人生の目標としています。
+My long-term research goal is to develop AI-powered robots that can operate autonomously in places with no prior maps and unreliable communications, such as earthquake-stricken areas, radioactively contaminated sites, underserved regions, and the Moon.
 
-研究の最大の特徴は、徹底的な高速化によって3D視覚センシングと動作計画を同時並列で行っている事です。
-
-これにより、ドローンや外部固定カメラでの事前地形スキャンを必要とせず、ロボットが単身で未知環境へ突入できます。
-
-My robot can autonomously move with mapping and online motion planning, for radiation environments, under-developing area, or Lunar.
-
-The epic feature of my researches is simultanious 3D recognition and motion planning. Everything works online.
-
-By thoroughly speeding up all processes, my humanoid robot system is able to navigate unknown environments by itself, without any pre-scanning by aerial drones or external cameras.
+I accelerate 3D perception and motion planning so they can run concurrently in real time. This allows a humanoid robot to enter and navigate unfamiliar terrain on its own, without a preliminary survey by drones or external cameras.
 
 
 [![](https://img.youtube.com/vi/-vjrfDbgqIA/0.jpg)](https://www.youtube.com/watch?v=-vjrfDbgqIA)
@@ -49,42 +45,22 @@ By thoroughly speeding up all processes, my humanoid robot system is able to nav
 
 [YouTube](https://www.youtube.com/@masatotsuru558)
 
+# Education
 
+* Apr 2009 – Mar 2015: Osaka Meisei Gakuen Junior and Senior High School, Osaka, Japan
+* Apr 2015 – Mar 2019: Department of Systems Science, School of Engineering Science, Osaka University, Japan
+* Apr 2019 – Mar 2021: M.Eng. in Systems Innovation, Graduate School of Engineering Science, Osaka University, Japan (Advisor: Prof. Kensuke Harada)
+* Apr 2021 – Mar 2024: Ph.D. in Engineering, Department of Systems Innovation, Graduate School of Engineering Science, Osaka University, Japan (Advisor: Prof. Kensuke Harada)
 
-# 学歴
-* 2009年4月 - 2015年3月 私立 大阪明星学園中学・高等学校
-* 2015年3月 - 2019年3月 国立 大阪大学 基礎工学部 システム科学科
-* 2019年4月 - 2021年3月 国立 大阪大学大学院 基礎工学研究科 システム創生専攻 修士(工学)(指導:原田研介教授)
-* 2021年4月 - 2024年3月 国立 大阪大学大学院 基礎工学研究科 システム創生専攻 博士(工学)(指導:原田研介教授)
+# Professional Experience
 
-# 経歴
-* 2019年10月 - 2024年3月 独立行政法人 産総研 情報・人間工学領域 AIST-CNRS Joint Robotics Lab.(JRL)
-* 2022年4月 - 2024年3月 日本学術振興会(JSPS) 特別研究員 DC2
-* 2024年4月 -  トヨタ自動車株式会社 未来創生センター
-  
-# 研究成果
-* 脚トルク制御とCentroidal Dynamics MPCに基づくヒューマノイドロボットの運動制御 (ロボティクス・メカトロニクス講演会2025)
+* Oct 2019 – Mar 2024: AIST–CNRS Joint Robotics Laboratory (JRL), Department of Information Technology and Human Factors, National Institute of Advanced Industrial Science and Technology (AIST), Japan
+* Apr 2022 – Mar 2024: Research Fellow (DC2), Japan Society for the Promotion of Science (JSPS)
+* Apr 2024 – Present: Frontier Research Center, Toyota Motor Corporation
+
+# Selected Research Publications
+
+* Leg Torque and Centroidal MPC-based Motion Control for a Humanoid Robot (ROBOMECH 2025)
 * [Online Object Searching by a Humanoid Robot in an Unknown Environment](https://ieeexplore.ieee.org/document/9361266)
 * [Online Multi-Contact Motion Replanning for Humanoid Robots with Semantic 3D Voxel Mapping: ExOctomap](https://www.mdpi.com/2541886)
-* その他学会での口頭発表・受賞歴複数
-
----
-
-
-# Educational Background
-* 2009.Apr - 2015.Mar Osaka Meisei Gakuen (Middle) High School, Osaka, Japan
-* 2015.Apr - 2019.Mar School of Engineering Science, Osaka University, Japan
-* 2019.Apr - 2021.Mar Master course in Graduate School of Engineering Science, Osaka University, Japan (Kensuke Harada Laboratory)
-* 2021.Apr - 2024.Mar Ph.D. course in Graduate School of Engineering Science, Osaka University, Japan (Kensuke Harada Laboratory)
-
-# Career
-
-* 2019.Oct - 2024.Mar AIST-CNRS Joint Robotics Lab., AIST, Japan
-* 2022.Apr - 2024.Mar JSPS Young Fellow DC2
-* 2024.Apr - Toyota Motor Coop. Frontier Research Center
-
-
-# Publication
-* [Online Object Searching by a Humanoid Robot in an Unknown Environment](https://ieeexplore.ieee.org/document/9361266)
-* [Online Multi-Contact Motion Replanning for Humanoid Robots with Semantic 3D Voxel Mapping: ExOctomap](https://www.mdpi.com/2541886)
-* and so on
+* Additional conference presentations and awards
